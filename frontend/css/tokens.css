@@ -1,0 +1,59 @@
+:root {
+  /* Celestial Fantasy Palette */
+  --bg-obsidian: #080d1a;
+  --bg-midnight: #0f172a;
+  --bg-surface: #141e33;
+  --bg-surface-elevated: #1b2844;
+  --bg-glass: rgba(17, 25, 45, 0.84);
+
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-glow: rgba(56, 189, 248, 0.38);
+  --border-gold: rgba(245, 185, 66, 0.42);
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --accent-cyan: #22d3ee;
+  --accent-gold: #f5b942;
+  --accent-violet: #a855f7;
+  --accent-emerald: #10b981;
+  --accent-rose: #fb7185;
+  --accent-amber: #fbbf24;
+
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 12px 32px rgba(2, 6, 23, 0.48);
+  --shadow-glow: 0 0 28px rgba(34, 211, 238, 0.18);
+}
+
+body.high-contrast {
+  --bg-obsidian: #02040a;
+  --bg-midnight: #070b14;
+  --bg-surface: #0e1628;
+  --border-subtle: rgba(255, 255, 255, 0.35);
+  --text-secondary: #f8fafc;
+}
+
+body.large-text {
+  font-size: 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body.reduced-motion *, body.reduced-motion *::before, body.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}
